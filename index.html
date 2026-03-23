@@ -1,0 +1,2471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>
+      Rawat Caterer – Professional Catering Services in Baijro(Pauri Garhwal),
+      Uttarakhand
+    </title>
+    <meta
+      name="description"
+      content="Rawat Caterer provides fresh, hygienic and delicious catering services for weddings, birthdays, engagements, receptions, pooja and all functions in Baijro, Uttarakhand. Contact: 7351877259"
+    />
+    <meta
+      name="keywords"
+      content="catering services Baijro, Uttarakhand caterer, wedding catering, birthday catering, Rawat Caterer, Dipesh Rawat, pooja catering, event catering Uttarakhand"
+    />
+    <meta name="author" content="Rawat Caterer – Dipesh Rawat" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://rawatcaterer.in/" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Rawat Caterer – Professional Catering in Baijro, Uttarakhand"
+    />
+    <meta
+      property="og:description"
+      content="Fresh, hygienic catering for weddings, parties and all functions. Call 7351877259"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400;1,700&family=Nunito:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --gold: #c9923a;
+        --gold-light: #e8b56a;
+        --gold-pale: #fbf0dc;
+        --deep: #140a00;
+        --brown: #3b1f00;
+        --cream: #fdfaf4;
+        --white: #ffffff;
+        --text: #231200;
+        --muted: #7a5530;
+        --accent: #8b1a1a;
+        --green: #2e7d32;
+        --border: rgba(201, 146, 58, 0.22);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Nunito", sans-serif;
+        background: var(--cream);
+        color: var(--text);
+        overflow-x: hidden;
+      }
+      ::-webkit-scrollbar {
+        width: 5px;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 3px;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      /* ── NAV ── */
+      #navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        height: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5%;
+        background: rgba(20, 10, 0, 0.94);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(201, 146, 58, 0.28);
+        transition:
+          height 0.3s,
+          background 0.3s;
+      }
+      #navbar.scrolled {
+        height: 58px;
+        background: rgba(20, 10, 0, 0.99);
+      }
+      .nav-logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.45rem;
+        font-weight: 800;
+        color: var(--gold);
+        text-decoration: none;
+        letter-spacing: 0.5px;
+        line-height: 1.1;
+      }
+      .nav-logo span {
+        display: block;
+        font-size: 0.65rem;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.45);
+        font-family: "Nunito", sans-serif;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-style: normal;
+      }
+      .nav-links {
+        display: flex;
+        gap: 1.8rem;
+        list-style: none;
+      }
+      .nav-links a {
+        color: rgba(255, 255, 255, 0.78);
+        text-decoration: none;
+        font-size: 0.83rem;
+        font-weight: 600;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+        position: relative;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        width: 0;
+        height: 1.5px;
+        background: var(--gold);
+        transition: width 0.3s;
+      }
+      .nav-links a:hover {
+        color: var(--gold);
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      .nav-cta-btn {
+        background: var(--gold);
+        color: var(--deep) !important;
+        padding: 8px 18px;
+        border-radius: 3px;
+        font-weight: 700 !important;
+        transition:
+          background 0.3s,
+          transform 0.2s !important;
+      }
+      .nav-cta-btn:hover {
+        background: var(--gold-light) !important;
+        transform: translateY(-1px);
+      }
+      .nav-cta-btn::after {
+        display: none !important;
+      }
+
+      /* hamburger */
+      .ham {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 4px;
+      }
+      .ham span {
+        display: block;
+        width: 23px;
+        height: 2px;
+        background: var(--gold);
+        border-radius: 2px;
+        transition: all 0.3s;
+      }
+      .ham.open span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+      .ham.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .ham.open span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+      }
+      .mob-menu {
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        position: fixed;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        background: rgba(20, 10, 0, 0.98);
+        z-index: 999;
+        border-bottom: 1px solid rgba(201, 146, 58, 0.25);
+      }
+      .mob-menu.open {
+        display: flex;
+      }
+      .mob-menu a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        padding: 1rem 5%;
+        border-bottom: 1px solid rgba(201, 146, 58, 0.1);
+        transition:
+          color 0.25s,
+          background 0.25s;
+      }
+      .mob-menu a:hover {
+        color: var(--gold);
+        background: rgba(201, 146, 58, 0.06);
+      }
+
+      /* ── HERO ── */
+      .hero {
+        min-height: 100vh;
+        background: var(--deep);
+        position: relative;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        padding: 0 5%;
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse at 15% 55%,
+            rgba(201, 146, 58, 0.14) 0%,
+            transparent 55%
+          ),
+          radial-gradient(
+            ellipse at 85% 25%,
+            rgba(139, 26, 26, 0.18) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at 55% 85%,
+            rgba(201, 146, 58, 0.07) 0%,
+            transparent 50%
+          );
+      }
+      .hero-dots {
+        position: absolute;
+        inset: 0;
+        opacity: 0.035;
+        background-image: radial-gradient(var(--gold) 1px, transparent 1px);
+        background-size: 28px 28px;
+      }
+      .hero-inner {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+        padding-top: 68px;
+      }
+      .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(201, 146, 58, 0.13);
+        border: 1px solid rgba(201, 146, 58, 0.38);
+        color: var(--gold-light);
+        padding: 5px 14px;
+        border-radius: 100px;
+        font-size: 0.72rem;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 1.4rem;
+      }
+      .hero-tag::before {
+        content: "✦";
+        font-size: 0.55rem;
+      }
+      .hero-h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+        font-weight: 800;
+        color: var(--white);
+        line-height: 1.1;
+        margin-bottom: 0.8rem;
+      }
+      .hero-h1 .line-gold {
+        color: var(--gold);
+        font-style: italic;
+      }
+      .hero-occasion {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(0.95rem, 1.8vw, 1.2rem);
+        color: rgba(255, 255, 255, 0.6);
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        margin-bottom: 1.8rem;
+        line-height: 1.8;
+      }
+      .hero-occasion strong {
+        color: var(--gold-light);
+        font-weight: 400;
+      }
+      .hero-btns {
+        display: flex;
+        gap: 0.9rem;
+        flex-wrap: wrap;
+        margin-bottom: 2.5rem;
+      }
+      .btn-gold {
+        background: var(--gold);
+        color: var(--deep);
+        padding: 13px 28px;
+        border-radius: 3px;
+        font-size: 0.88rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        border: none;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s;
+        cursor: pointer;
+      }
+      .btn-gold:hover {
+        background: var(--gold-light);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(201, 146, 58, 0.35);
+      }
+      .btn-wa {
+        background: #25d366;
+        color: #fff;
+        padding: 13px 28px;
+        border-radius: 3px;
+        font-size: 0.88rem;
+        font-weight: 700;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        transition: all 0.3s;
+      }
+      .btn-wa:hover {
+        background: #1ebe5d;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(37, 211, 102, 0.35);
+      }
+      .hero-stats {
+        display: flex;
+        gap: 2rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(201, 146, 58, 0.2);
+        flex-wrap: wrap;
+      }
+      .h-stat-val {
+        font-family: "Playfair Display", serif;
+        font-size: 1.9rem;
+        font-weight: 800;
+        color: var(--gold);
+        line-height: 1;
+      }
+      .h-stat-lbl {
+        font-size: 0.72rem;
+        color: rgba(255, 255, 255, 0.45);
+        margin-top: 0.3rem;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+      }
+
+      /* hero cards */
+      .hero-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+      .hc {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(201, 146, 58, 0.2);
+        border-radius: 5px;
+        padding: 1.4rem 1.2rem;
+        transition: all 0.35s;
+      }
+      .hc:hover {
+        background: rgba(201, 146, 58, 0.1);
+        border-color: rgba(201, 146, 58, 0.5);
+        transform: translateY(-3px);
+      }
+      .hc:nth-child(2) {
+        margin-top: 1.2rem;
+      }
+      .hc:nth-child(4) {
+        margin-top: -1.2rem;
+      }
+      .hc-icon {
+        font-size: 1.9rem;
+        margin-bottom: 0.6rem;
+      }
+      .hc-title {
+        font-family: "Playfair Display", serif;
+        font-size: 0.95rem;
+        color: var(--gold-light);
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+      }
+      .hc-text {
+        font-size: 0.76rem;
+        color: rgba(255, 255, 255, 0.45);
+        line-height: 1.55;
+      }
+
+      /* ── SECTION COMMONS ── */
+      section {
+        padding: 5.5rem 5%;
+      }
+      .sec-wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .sec-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.72rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 700;
+        margin-bottom: 0.9rem;
+      }
+      .sec-tag::before {
+        content: "";
+        display: block;
+        width: 28px;
+        height: 1.5px;
+        background: var(--gold);
+      }
+      .sec-h2 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(1.8rem, 3.8vw, 2.8rem);
+        font-weight: 800;
+        line-height: 1.15;
+        margin-bottom: 0.8rem;
+      }
+      .sec-sub {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.1rem;
+        color: var(--muted);
+        font-weight: 300;
+        line-height: 1.75;
+        max-width: 520px;
+      }
+      .divider {
+        width: 55px;
+        height: 3px;
+        background: linear-gradient(90deg, var(--gold), var(--gold-light));
+        margin: 0.8rem 0 1.4rem;
+        border-radius: 2px;
+      }
+      .divider.center {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .gold {
+        color: var(--gold);
+      }
+
+      /* reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(22px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* ── ABOUT ── */
+      .about {
+        background: var(--white);
+      }
+      .about-inner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+      }
+      .about-badges {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-top: 2rem;
+      }
+      .ab {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        background: var(--gold-pale);
+        border: 1px solid rgba(201, 146, 58, 0.25);
+        border-radius: 100px;
+        padding: 7px 16px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: var(--brown);
+      }
+      .about-blocks {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+      .ablock {
+        background: var(--cream);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 1.5rem;
+        text-align: center;
+        transition: all 0.3s;
+      }
+      .ablock:hover {
+        border-color: var(--gold);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 24px rgba(61, 35, 0, 0.08);
+      }
+      .ablock-icon {
+        font-size: 2.2rem;
+        margin-bottom: 0.6rem;
+      }
+      .ablock-num {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--gold);
+      }
+      .ablock-lbl {
+        font-size: 0.76rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        margin-top: 0.2rem;
+      }
+
+      /* ── SERVICES ── */
+      .services {
+        background: var(--cream);
+      }
+      .svc-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+      }
+      .svc-card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 2.2rem 1.8rem;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s;
+      }
+      .svc-card::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: linear-gradient(90deg, var(--gold), var(--gold-light));
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.4s;
+      }
+      .svc-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 40px rgba(59, 31, 0, 0.1);
+        border-color: rgba(201, 146, 58, 0.5);
+      }
+      .svc-card:hover::after {
+        transform: scaleX(1);
+      }
+      .svc-icon {
+        width: 56px;
+        height: 56px;
+        background: var(--gold-pale);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        margin-bottom: 1.2rem;
+        transition: background 0.3s;
+      }
+      .svc-card:hover .svc-icon {
+        background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      }
+      .svc-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--brown);
+        margin-bottom: 0.5rem;
+      }
+      .svc-desc {
+        font-size: 0.84rem;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .svc-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: var(--accent);
+        color: #fff;
+        font-size: 0.6rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        padding: 3px 9px;
+        border-radius: 100px;
+        font-weight: 700;
+      }
+
+      /* ── WHY US ── */
+      .whyus {
+        background: var(--deep);
+        position: relative;
+        overflow: hidden;
+      }
+      .whyus::before {
+        content: "";
+        position: absolute;
+        top: -40%;
+        right: -10%;
+        width: 55%;
+        height: 180%;
+        background: radial-gradient(
+          ellipse,
+          rgba(201, 146, 58, 0.07) 0%,
+          transparent 65%
+        );
+        pointer-events: none;
+      }
+      .why-inner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+      }
+      .whyus .sec-h2 {
+        color: var(--white);
+      }
+      .whyus .sec-sub {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      .why-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        margin-top: 1.8rem;
+      }
+      .why-item {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(201, 146, 58, 0.14);
+        border-radius: 5px;
+        padding: 1.2rem;
+        transition: all 0.3s;
+      }
+      .why-item:hover {
+        background: rgba(201, 146, 58, 0.09);
+        border-color: rgba(201, 146, 58, 0.35);
+      }
+      .why-ic {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        background: rgba(201, 146, 58, 0.14);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+      }
+      .why-title {
+        font-weight: 700;
+        color: var(--gold-light);
+        font-size: 0.93rem;
+        margin-bottom: 0.25rem;
+      }
+      .why-text {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.48);
+        line-height: 1.6;
+      }
+      .why-right {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+      .wbox {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(201, 146, 58, 0.18);
+        border-radius: 5px;
+        padding: 1.8rem 1rem;
+        text-align: center;
+        transition: all 0.3s;
+      }
+      .wbox:hover {
+        background: rgba(201, 146, 58, 0.12);
+        border-color: rgba(201, 146, 58, 0.4);
+      }
+      .wbox-num {
+        font-family: "Playfair Display", serif;
+        font-size: 2.2rem;
+        font-weight: 800;
+        color: var(--gold);
+      }
+      .wbox-lbl {
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.45);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-top: 0.3rem;
+      }
+      .wbox-big {
+        grid-column: span 2;
+      }
+
+      /* ── GALLERY ── */
+      .gallery {
+        background: var(--white);
+      }
+      .gal-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+      }
+      .gi {
+        border-radius: 6px;
+        overflow: hidden;
+        background: var(--cream);
+        border: 1px solid var(--border);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 1.8rem 1rem;
+        min-height: 155px;
+        transition: all 0.4s;
+        cursor: default;
+      }
+      .gi:hover {
+        border-color: var(--gold);
+        transform: scale(1.02);
+        box-shadow: 0 12px 30px rgba(59, 31, 0, 0.1);
+      }
+      .gi.span2 {
+        grid-column: span 2;
+        min-height: 240px;
+      }
+      .gi-emoji {
+        font-size: 2.5rem;
+        margin-bottom: 0.7rem;
+        line-height: 1;
+      }
+      .gi.span2 .gi-emoji {
+        font-size: 4rem;
+      }
+      .gi-label {
+        font-family: "Playfair Display", serif;
+        font-size: 0.9rem;
+        color: var(--brown);
+        font-weight: 600;
+      }
+      .gi.span2 .gi-label {
+        font-size: 1.3rem;
+      }
+      .gi-sub {
+        font-size: 0.72rem;
+        color: var(--muted);
+        margin-top: 0.25rem;
+      }
+
+      /* ── PACKAGES ── */
+      .packages {
+        background: var(--cream);
+      }
+      .pkg-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+      .pkg {
+        border-radius: 6px;
+        border: 1px solid var(--border);
+        background: var(--white);
+        overflow: hidden;
+        transition: all 0.4s;
+        position: relative;
+      }
+      .pkg:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 24px 48px rgba(59, 31, 0, 0.11);
+        border-color: var(--gold);
+      }
+      .pkg.feat {
+        border-color: var(--gold);
+        background: var(--deep);
+      }
+      .pkg-pop {
+        position: absolute;
+        top: 0;
+        right: 1.8rem;
+        background: var(--gold);
+        color: var(--deep);
+        font-size: 0.62rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 0 0 6px 6px;
+        font-weight: 800;
+      }
+      .pkg-head {
+        padding: 1.8rem 2rem 1.4rem;
+        border-bottom: 1px solid rgba(201, 146, 58, 0.14);
+      }
+      .pkg-tier {
+        font-size: 0.7rem;
+        color: var(--gold);
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 0.4rem;
+      }
+      .pkg-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--brown);
+        margin-bottom: 0.4rem;
+      }
+      .pkg.feat .pkg-name {
+        color: var(--gold-light);
+      }
+      .pkg-desc {
+        font-size: 0.82rem;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .pkg.feat .pkg-desc {
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .pkg-body {
+        padding: 1.4rem 2rem 1.8rem;
+      }
+      .pkg-items {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+        margin-bottom: 1.4rem;
+      }
+      .pkg-items li {
+        font-size: 0.83rem;
+        color: var(--text);
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+      }
+      .pkg.feat .pkg-items li {
+        color: rgba(255, 255, 255, 0.72);
+      }
+      .pkg-items li::before {
+        content: "✦";
+        color: var(--gold);
+        font-size: 0.52rem;
+      }
+      .pkg-note {
+        font-size: 0.75rem;
+        color: var(--muted);
+        margin-bottom: 1rem;
+        font-style: italic;
+      }
+      .pkg.feat .pkg-note {
+        color: rgba(255, 255, 255, 0.38);
+      }
+      .pkg-btn {
+        display: block;
+        text-align: center;
+        padding: 11px;
+        border-radius: 3px;
+        font-size: 0.84rem;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-family: "Nunito", sans-serif;
+      }
+      .pb-out {
+        background: transparent;
+        color: var(--brown);
+        border: 1px solid rgba(59, 31, 0, 0.28);
+      }
+      .pb-out:hover {
+        background: var(--gold);
+        color: var(--deep);
+        border-color: var(--gold);
+      }
+      .pb-fill {
+        background: var(--gold);
+        color: var(--deep);
+      }
+      .pb-fill:hover {
+        background: var(--gold-light);
+        transform: translateY(-1px);
+      }
+
+      /* ── TESTIMONIALS ── */
+      .testimonials {
+        background: var(--white);
+      }
+      .tst-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+        gap: 1.5rem;
+      }
+      .tst-card {
+        background: var(--cream);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 2rem;
+        position: relative;
+        transition: all 0.3s;
+      }
+      .tst-card:hover {
+        box-shadow: 0 16px 32px rgba(59, 31, 0, 0.08);
+        transform: translateY(-3px);
+        border-color: var(--gold);
+      }
+      .tst-q {
+        font-size: 4rem;
+        color: var(--gold-pale);
+        font-family: "Playfair Display", serif;
+        position: absolute;
+        top: 0.5rem;
+        left: 1.4rem;
+        line-height: 1;
+      }
+      .tst-stars {
+        color: var(--gold);
+        font-size: 0.85rem;
+        letter-spacing: 2px;
+        margin-bottom: 0.9rem;
+      }
+      .tst-text {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.05rem;
+        color: var(--text);
+        line-height: 1.78;
+        font-style: italic;
+        margin-bottom: 1.4rem;
+      }
+      .tst-author {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      .tst-av {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--gold), var(--gold-light));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+      }
+      .tst-name {
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: var(--brown);
+      }
+      .tst-event {
+        font-size: 0.72rem;
+        color: var(--muted);
+        margin-top: 0.15rem;
+      }
+
+      /* ── CONTACT ── */
+      .contact {
+        background: var(--cream);
+      }
+      .con-inner {
+        display: grid;
+        grid-template-columns: 1fr 1.35fr;
+        gap: 5rem;
+        align-items: start;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      .con-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+      }
+      .con-card {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 1.2rem;
+        transition: all 0.3s;
+      }
+      .con-card:hover {
+        border-color: var(--gold);
+      }
+      .con-ic {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        background: var(--gold-pale);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+      }
+      .con-lbl {
+        font-size: 0.72rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        margin-bottom: 0.2rem;
+        font-weight: 700;
+      }
+      .con-val {
+        font-size: 0.93rem;
+        color: var(--brown);
+        font-weight: 700;
+      }
+      .con-val a {
+        color: var(--brown);
+        text-decoration: none;
+      }
+      .con-val a:hover {
+        color: var(--gold);
+      }
+      .con-action-btns {
+        display: flex;
+        gap: 0.8rem;
+        margin-top: 1.5rem;
+      }
+      .cta-call {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: var(--deep);
+        color: var(--gold);
+        padding: 13px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.88rem;
+        border: 1px solid rgba(201, 146, 58, 0.35);
+        transition: all 0.3s;
+      }
+      .cta-call:hover {
+        background: var(--gold);
+        color: var(--deep);
+      }
+      .cta-wab {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background: #25d366;
+        color: #fff;
+        padding: 13px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.88rem;
+        transition: all 0.3s;
+      }
+      .cta-wab:hover {
+        background: #1ebe5d;
+        transform: translateY(-1px);
+      }
+
+      /* form */
+      .con-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+      }
+      .f-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+      .f-grp {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+      .f-label {
+        font-size: 0.73rem;
+        font-weight: 700;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .f-input,
+      .f-select,
+      .f-textarea {
+        padding: 11px 13px;
+        border-radius: 3px;
+        border: 1px solid rgba(201, 146, 58, 0.25);
+        background: var(--white);
+        color: var(--text);
+        font-family: "Nunito", sans-serif;
+        font-size: 0.88rem;
+        transition: all 0.3s;
+        outline: none;
+      }
+      .f-input:focus,
+      .f-select:focus,
+      .f-textarea:focus {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 3px rgba(201, 146, 58, 0.1);
+      }
+      .f-textarea {
+        min-height: 105px;
+        resize: vertical;
+      }
+      .f-submit {
+        background: var(--deep);
+        color: var(--gold);
+        padding: 13px 30px;
+        border: 1px solid rgba(201, 146, 58, 0.38);
+        border-radius: 3px;
+        font-family: "Nunito", sans-serif;
+        font-size: 0.88rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        cursor: pointer;
+        transition: all 0.3s;
+        align-self: flex-start;
+      }
+      .f-submit:hover {
+        background: var(--gold);
+        color: var(--deep);
+      }
+      .f-msg {
+        display: none;
+        color: var(--green);
+        font-size: 0.83rem;
+        padding: 0.3rem 0;
+        font-weight: 600;
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: var(--deep);
+        border-top: 1px solid rgba(201, 146, 58, 0.2);
+        padding: 4rem 5% 2rem;
+      }
+      .foot-top {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 3rem;
+        padding-bottom: 3rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        margin-bottom: 2rem;
+      }
+      .foot-logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.55rem;
+        font-weight: 800;
+        color: var(--gold);
+        margin-bottom: 0.8rem;
+      }
+      .foot-logo span {
+        font-style: italic;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .foot-about {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.38);
+        line-height: 1.75;
+        max-width: 270px;
+      }
+      .foot-social {
+        display: flex;
+        gap: 0.7rem;
+        margin-top: 1.4rem;
+      }
+      .s-btn {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        background: rgba(201, 146, 58, 0.1);
+        border: 1px solid rgba(201, 146, 58, 0.22);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+        cursor: pointer;
+        transition: all 0.3s;
+        text-decoration: none;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .s-btn:hover {
+        background: var(--gold);
+        color: var(--deep);
+        transform: translateY(-2px);
+      }
+      .foot-h {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 700;
+        margin-bottom: 1.1rem;
+      }
+      .foot-ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+      }
+      .foot-ul li a,
+      .foot-ul li {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.38);
+        text-decoration: none;
+        transition: color 0.3s;
+        cursor: default;
+      }
+      .foot-ul li a:hover {
+        color: var(--gold-light);
+      }
+      .foot-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .foot-copy {
+        font-size: 0.75rem;
+        color: rgba(255, 255, 255, 0.25);
+      }
+      .foot-dev {
+        font-size: 0.75rem;
+        color: rgba(255, 255, 255, 0.25);
+      }
+      .foot-dev a {
+        color: rgba(201, 146, 58, 0.6);
+        text-decoration: none;
+      }
+      .foot-dev a:hover {
+        color: var(--gold);
+      }
+
+      /* ── FLOATING ── */
+      .float-wrap {
+        position: fixed;
+        bottom: 1.8rem;
+        right: 1.8rem;
+        z-index: 900;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.6rem;
+      }
+      .f-wa {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        background: #25d366;
+        color: #fff;
+        padding: 11px 18px;
+        border-radius: 100px;
+        font-size: 0.83rem;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 4px 18px rgba(37, 211, 102, 0.4);
+        transition: all 0.3s;
+      }
+      .f-wa:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 26px rgba(37, 211, 102, 0.5);
+      }
+      .f-call {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: var(--gold);
+        color: var(--deep);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.15rem;
+        text-decoration: none;
+        box-shadow: 0 4px 18px rgba(201, 146, 58, 0.4);
+        transition: all 0.3s;
+      }
+      .f-call:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 26px rgba(201, 146, 58, 0.5);
+      }
+
+      /* ── ANIMATIONS ── */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(28px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .hero-text {
+        animation: fadeUp 0.85s ease both;
+      }
+      .hero-cards {
+        animation: fadeUp 0.85s 0.2s ease both;
+      }
+
+      /* ── RESPONSIVE ── */
+      @media (max-width: 1024px) {
+        .hero-inner {
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+          padding-top: 90px;
+        }
+        .hero-cards {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        .hc:nth-child(2),
+        .hc:nth-child(4) {
+          margin-top: 0;
+        }
+        .about-inner {
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+        }
+        .why-inner {
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+        }
+        .con-inner {
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+        }
+        .foot-top {
+          grid-template-columns: 1fr 1fr;
+          gap: 2rem;
+        }
+        .gal-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 768px) {
+        .nav-links,
+        .nav-cta-desktop {
+          display: none;
+        }
+        .ham {
+          display: flex;
+        }
+        section {
+          padding: 4rem 5%;
+        }
+        .hero-inner {
+          padding-top: 80px;
+        }
+        .hero-btns {
+          flex-direction: column;
+        }
+        .btn-gold,
+        .btn-wa {
+          text-align: center;
+          justify-content: center;
+        }
+        .hero-cards {
+          grid-template-columns: 1fr 1fr;
+        }
+        .hero-stats {
+          gap: 1.3rem;
+        }
+        .f-row {
+          grid-template-columns: 1fr;
+        }
+        .foot-top {
+          grid-template-columns: 1fr;
+        }
+        .foot-bottom {
+          flex-direction: column;
+          text-align: center;
+        }
+        .con-action-btns {
+          flex-direction: column;
+        }
+        .about-blocks {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 480px) {
+        .hero-cards {
+          grid-template-columns: 1fr;
+        }
+        .hc:nth-child(2),
+        .hc:nth-child(3),
+        .hc:nth-child(4) {
+          display: none;
+        }
+        .gal-grid {
+          grid-template-columns: 1fr;
+        }
+        .gi.span2 {
+          grid-column: span 1;
+        }
+        .f-wa span {
+          display: none;
+        }
+        .f-wa {
+          padding: 12px;
+          border-radius: 50%;
+          width: 50px;
+          height: 50px;
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ══ NAV ══ -->
+    <nav id="navbar">
+      <a href="#home" class="nav-logo">
+        Rawat Caterer
+        <span>Baijro, Uttarakhand</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li>
+          <a href="#contact" class="nav-cta-btn nav-cta-desktop">Book Now</a>
+        </li>
+      </ul>
+      <button class="ham" id="ham" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mob-menu" id="mobMenu">
+      <a href="#about" onclick="closeMob()">About Us</a>
+      <a href="#services" onclick="closeMob()">Our Services</a>
+      <a href="#gallery" onclick="closeMob()">Gallery</a>
+      <a href="#testimonials" onclick="closeMob()">Reviews</a>
+      <a href="#contact" onclick="closeMob()">📞 Book Now</a>
+    </div>
+
+    <!-- ══ HERO ══ -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-dots"></div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-tag">
+            Baijro Pauri Garhwal, Uttarakhand · Est. 2012
+          </div>
+          <h1 class="hero-h1">
+            Rawat Caterer –<br />
+            <span class="line-gold">Professional Catering</span><br />
+            in Baijro
+          </h1>
+          <p class="hero-occasion">
+            <strong>Wedding</strong> • <strong>Birthday</strong> •
+            <strong>Engagement</strong> • <strong>Reception</strong> •
+            <strong>Pooja</strong> • <strong>Family Functions</strong>
+          </p>
+          <div class="hero-btns">
+            <a href="tel:7351877259" class="btn-gold"
+              >📞 Call Now: 7351877259</a
+            >
+            <a
+              href="https://wa.me/917351877259?text=Hello%20Rawat%20Caterer%2C%20I%20want%20to%20enquire%20about%20catering%20services."
+              target="_blank"
+              class="btn-wa"
+              >💬 WhatsApp Us</a
+            >
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="h-stat-val">200+</div>
+              <div class="h-stat-lbl">Events Served</div>
+            </div>
+            <div>
+              <div class="h-stat-val">15+</div>
+              <div class="h-stat-lbl">Years of Trust</div>
+            </div>
+            <div>
+              <div class="h-stat-val">2k+</div>
+              <div class="h-stat-lbl">Happy Guests</div>
+            </div>
+            <div>
+              <div class="h-stat-val">100%</div>
+              <div class="h-stat-lbl">Fresh Food</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-cards">
+          <div class="hc">
+            <div class="hc-icon">💒</div>
+            <div class="hc-title">Wedding Catering</div>
+            <div class="hc-text">
+              Grand wedding feasts with full buffet setup & live counters
+            </div>
+          </div>
+          <div class="hc">
+            <div class="hc-icon">🎂</div>
+            <div class="hc-title">Birthday Parties</div>
+            <div class="hc-text">
+              Fun setups with snacks, food & sweet counters
+            </div>
+          </div>
+          <div class="hc">
+            <div class="hc-icon">💍</div>
+            <div class="hc-title">Engagement & Reception</div>
+            <div class="hc-text">
+              Elegant spreads for ring ceremonies & receptions
+            </div>
+          </div>
+          <div class="hc">
+            <div class="hc-icon">🪔</div>
+            <div class="hc-title">Pooja & Havan</div>
+            <div class="hc-text">
+              Traditional satvik thali & prasadam arrangements
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ABOUT ══ -->
+    <section class="about" id="about">
+      <div class="sec-wrap about-inner">
+        <div class="reveal">
+          <div class="sec-tag">Who We Are</div>
+          <h2 class="sec-h2">
+            Your Trusted Caterer in <span class="gold">Baijro</span>
+          </h2>
+          <div class="divider"></div>
+          <p class="sec-sub">
+            Rawat Caterer, owned by <strong>Dipesh Rawat</strong>, has been
+            serving fresh, hygienic and delicious food for weddings, parties and
+            all types of functions in Baijro and surrounding areas of
+            Uttarakhand.
+          </p>
+          <p
+            style="
+              margin-top: 1rem;
+              font-size: 0.9rem;
+              color: var(--muted);
+              line-height: 1.75;
+              max-width: 500px;
+            "
+          >
+            From intimate family poojas to grand wedding banquets, we bring
+            authentic flavours and warm hospitality to every plate. We cater
+            functions
+            <strong style="color: var(--brown)">with full material</strong>
+            (ingredients, utensils, setup, staff) or
+            <strong style="color: var(--brown)">without material</strong>
+            (cooking &amp; service only) — as per your need and budget. All
+            services are provided at the
+            <strong style="color: var(--brown)">best reasonable rates</strong>
+            so everyone in Baijro and nearby villages can afford a memorable
+            celebration.
+          </p>
+          <p
+            style="
+              margin-top: 0.8rem;
+              font-size: 0.88rem;
+              color: var(--muted);
+              line-height: 1.7;
+              max-width: 500px;
+            "
+          >
+            🍬 We also prepare fresh homemade
+            <strong style="color: var(--brown)">Sweets</strong> for your events
+            — <em>Ladu, Balushai, Namakpara, Shakkar Para, Mathi</em> — all made
+            with pure desi ghee and traditional recipes.
+          </p>
+          <div class="about-badges">
+            <div class="ab">🌿 100% Fresh Ingredients</div>
+            <div class="ab">🧑‍🍳 Experienced Team</div>
+            <div class="ab">📍 Local Baijro Caterer</div>
+            <div class="ab">💰 Best Reasonable Rates</div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="about-blocks">
+            <div class="ablock">
+              <div class="ablock-icon">🍽️</div>
+              <div class="ablock-num">200+</div>
+              <div class="ablock-lbl">Events Catered</div>
+            </div>
+            <div class="ablock">
+              <div class="ablock-icon">⭐</div>
+              <div class="ablock-num">4.9★</div>
+              <div class="ablock-lbl">Customer Rating</div>
+            </div>
+            <div class="ablock">
+              <div class="ablock-icon">🎉</div>
+              <div class="ablock-num">15+</div>
+              <div class="ablock-lbl">Years Experience</div>
+            </div>
+            <div class="ablock">
+              <div class="ablock-icon">👨‍🍳</div>
+              <div class="ablock-num">20+</div>
+              <div class="ablock-lbl">Staff Members</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SERVICES ══ -->
+    <section class="services" id="services">
+      <div class="sec-wrap">
+        <div class="section-header reveal">
+          <div class="sec-tag">What We Offer</div>
+          <h2 class="sec-h2">
+            Catering for Every <span class="gold">Occasion</span>
+          </h2>
+          <div class="divider"></div>
+          <p class="sec-sub">
+            We provide complete catering solutions for all types of events —
+            from sacred rituals to grand celebrations.
+          </p>
+        </div>
+        <br />
+        <div class="svc-grid">
+          <div class="svc-card reveal">
+            <div class="svc-icon">💒</div>
+            <div class="svc-name">Wedding Catering</div>
+            <p class="svc-desc">
+              Full wedding catering from baraat to reception — multi-course
+              meals, live counters, dessert stations and elegant buffet setup
+              for 50 to 1000+ guests.
+            </p>
+            <div class="svc-badge">Most Popular</div>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon">🎂</div>
+            <div class="svc-name">Birthday Party Catering</div>
+            <p class="svc-desc">
+              Themed food stations, finger foods, snacks, chaat counters and
+              birthday party menus — for kids, adults and milestone birthday
+              celebrations.
+            </p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon">💍</div>
+            <div class="svc-name">Engagement & Reception</div>
+            <p class="svc-desc">
+              Elegant food spreads for ring ceremonies, sagai and wedding
+              receptions — cocktail snacks, mocktails and plated dinner options.
+            </p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon">🪔</div>
+            <div class="svc-name">Religious Functions & Pooja</div>
+            <p class="svc-desc">
+              Satvik pure-veg thalis, prasadam preparation, havan bhog, navratri
+              specials and all religious occasion menus — prepared with
+              devotion.
+            </p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon">🍛</div>
+            <div class="svc-name">Veg &amp; Non-Veg Catering</div>
+            <p class="svc-desc">
+              Complete vegetarian and non-vegetarian menus with North Indian,
+              Pahadi and special Uttarakhand traditional dishes for all types of
+              events.
+            </p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon">🍬</div>
+            <div class="svc-name">Sweets &amp; Snacks for Events</div>
+            <p class="svc-desc">
+              Fresh homemade sweets prepared in pure desi ghee —
+              <strong
+                >Ladu, Balushai, Namakpara, Shakkar Para &amp; Mathi</strong
+              >
+              — available for all occasions and celebrations.
+            </p>
+          </div>
+        </div>
+
+        <!-- With / Without Material Banner -->
+        <div
+          style="
+            margin-top: 2.5rem;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2rem 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+          "
+        >
+          <div style="flex: 1; min-width: 220px">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem">🧑‍🍳</div>
+            <div
+              style="
+                font-family: &quot;Playfair Display&quot;, serif;
+                font-size: 1.1rem;
+                font-weight: 700;
+                color: var(--brown);
+                margin-bottom: 0.4rem;
+              "
+            >
+              With Full Material
+            </div>
+            <div
+              style="font-size: 0.83rem; color: var(--muted); line-height: 1.6"
+            >
+              We bring everything — raw ingredients, utensils, gas, setup &amp;
+              service staff. You just invite your guests!
+            </div>
+          </div>
+          <div
+            style="
+              width: 1px;
+              background: var(--border);
+              min-height: 80px;
+              align-self: stretch;
+            "
+          ></div>
+          <div style="flex: 1; min-width: 220px">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem">🍳</div>
+            <div
+              style="
+                font-family: &quot;Playfair Display&quot;, serif;
+                font-size: 1.1rem;
+                font-weight: 700;
+                color: var(--brown);
+                margin-bottom: 0.4rem;
+              "
+            >
+              Without Material
+            </div>
+            <div
+              style="font-size: 0.83rem; color: var(--muted); line-height: 1.6"
+            >
+              You arrange the ingredients &amp; utensils, our expert team
+              handles all the cooking, serving &amp; cleanup.
+            </div>
+          </div>
+          <div
+            style="
+              width: 1px;
+              background: var(--border);
+              min-height: 80px;
+              align-self: stretch;
+            "
+          ></div>
+          <div style="flex: 1; min-width: 220px">
+            <div style="font-size: 2rem; margin-bottom: 0.5rem">💰</div>
+            <div
+              style="
+                font-family: &quot;Playfair Display&quot;, serif;
+                font-size: 1.1rem;
+                font-weight: 700;
+                color: var(--brown);
+                margin-bottom: 0.4rem;
+              "
+            >
+              Best Reasonable Rates
+            </div>
+            <div
+              style="font-size: 0.83rem; color: var(--muted); line-height: 1.6"
+            >
+              Affordable pricing for every budget — because every family in
+              Baijro deserves a grand celebration.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ WHY CHOOSE US ══ -->
+    <section class="whyus" id="why">
+      <div class="sec-wrap why-inner">
+        <div class="reveal">
+          <div class="sec-tag" style="color: var(--gold)">Why Choose Us</div>
+          <h2 class="sec-h2">
+            The Rawat Caterer <span style="color: var(--gold)">Promise</span>
+          </h2>
+          <div class="divider"></div>
+          <p class="sec-sub">
+            We don't just serve food — we create memories. Our team delivers
+            passion, freshness and reliability at every event.
+          </p>
+          <div class="why-list">
+            <div class="why-item">
+              <div class="why-ic">🌿</div>
+              <div>
+                <div class="why-title">Fresh &amp; Hygienic Food</div>
+                <div class="why-text">
+                  We source fresh ingredients daily. All food is prepared
+                  hygienically on-site at your venue — no pre-cooked shortcuts,
+                  ever.
+                </div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-ic">👨‍🍳</div>
+              <div>
+                <div class="why-title">Experienced Catering Team</div>
+                <div class="why-text">
+                  Our trained chefs and service staff have hands-on experience
+                  catering hundreds of weddings, parties and religious
+                  functions.
+                </div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-ic">💰</div>
+              <div>
+                <div class="why-title">Best Reasonable Rates</div>
+                <div class="why-text">
+                  We offer services with full material or without material —
+                  both at honest, budget-friendly rates. No hidden costs, ever.
+                </div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-ic">⏰</div>
+              <div>
+                <div class="why-title">On-Time Service</div>
+                <div class="why-text">
+                  We respect your schedule. Our team arrives early, sets up
+                  completely and ensures food is served hot and on time, always.
+                </div>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-ic">📍</div>
+              <div>
+                <div class="why-title">Trusted Local Caterer</div>
+                <div class="why-text">
+                  A proud local business from Baijro — we understand the
+                  culture, traditions and tastes of Uttarakhand better than
+                  anyone else.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="why-right">
+            <div class="wbox wbox-big">
+              <div style="font-size: 3rem">🏆</div>
+              <div class="wbox-num" style="margin-top: 0.5rem">
+                Uttarakhand's
+              </div>
+              <div class="wbox-lbl">Most Trusted Local Caterer</div>
+            </div>
+            <div class="wbox">
+              <div class="wbox-num">200+</div>
+              <div class="wbox-lbl">Events Served</div>
+            </div>
+            <div class="wbox">
+              <div class="wbox-num">4.9★</div>
+              <div class="wbox-lbl">Avg. Rating</div>
+            </div>
+            <div class="wbox">
+              <div style="font-size: 1.8rem">🌿</div>
+              <div class="wbox-lbl" style="margin-top: 0.4rem">
+                Fresh Prep<br />Every Event
+              </div>
+            </div>
+            <div class="wbox">
+              <div style="font-size: 1.8rem">✅</div>
+              <div class="wbox-lbl" style="margin-top: 0.4rem">
+                On-Time<br />Guarantee
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ GALLERY ══ -->
+    <section class="gallery" id="gallery">
+      <div class="sec-wrap">
+        <div class="reveal" style="text-align: center">
+          <div class="sec-tag" style="justify-content: center">Our Events</div>
+          <h2 class="sec-h2" style="text-align: center">
+            Celebrations We've <span class="gold">Made Special</span>
+          </h2>
+          <div class="divider center"></div>
+          <p class="sec-sub" style="text-align: center; margin: 0 auto 2.5rem">
+            A glimpse into the events we've catered across Baijro and
+            Uttarakhand.
+          </p>
+        </div>
+        <div class="gal-grid reveal">
+          <div class="gi span2">
+            <div class="gi-emoji">💒</div>
+            <div class="gi-label">Grand Wedding Banquets</div>
+            <div class="gi-sub">Full buffet setup · 50 to 1000+ guests</div>
+          </div>
+          <div class="gi">
+            <div class="gi-emoji">🎂</div>
+            <div class="gi-label">Birthday Parties</div>
+            <div class="gi-sub">Fun, themed food stations</div>
+          </div>
+          <div class="gi">
+            <div class="gi-emoji">💍</div>
+            <div class="gi-label">Engagements</div>
+            <div class="gi-sub">Elegant ring ceremony spreads</div>
+          </div>
+          <div class="gi span2">
+            <div class="gi-emoji">🪔</div>
+            <div class="gi-label">Pooja &amp; Religious Ceremonies</div>
+            <div class="gi-sub">Traditional satvik thali · prasadam · bhog</div>
+          </div>
+          <div class="gi">
+            <div class="gi-emoji">🍬</div>
+            <div class="gi-label">Sweet Counters</div>
+            <div class="gi-sub">Fresh homemade mithai</div>
+          </div>
+          <div class="gi">
+            <div class="gi-emoji">🍽️</div>
+            <div class="gi-label">Buffet Setup</div>
+            <div class="gi-sub">Clean, organized service</div>
+          </div>
+          <div class="gi">
+            <div class="gi-emoji">🎉</div>
+            <div class="gi-label">Family Functions</div>
+            <div class="gi-sub">All occasions, big or small</div>
+          </div>
+          <div class="gi">
+            <div class="gi-emoji">👶</div>
+            <div class="gi-label">Baby Shower &amp; Mundan</div>
+            <div class="gi-sub">Wholesome celebration menus</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ TESTIMONIALS ══ -->
+    <section class="testimonials" id="testimonials">
+      <div class="sec-wrap">
+        <div class="reveal" style="text-align: center">
+          <div class="sec-tag" style="justify-content: center">
+            Customer Reviews
+          </div>
+          <h2 class="sec-h2" style="text-align: center">
+            What Our Guests <span class="gold">Say</span>
+          </h2>
+          <div class="divider center"></div>
+        </div>
+        <div class="tst-grid">
+          <div class="tst-card reveal">
+            <div class="tst-q">"</div>
+            <div class="tst-stars">★★★★★</div>
+            <p class="tst-text">
+              Rawat Caterer ne humari beti ki shaadi ko aur bhi khaas bana diya.
+              Khana bahut fresh tha aur service ekdum on-time. Poore gaon ne
+              tarif ki!
+            </p>
+            <div class="tst-author">
+              <div class="tst-av">👨‍👩‍👧</div>
+              <div>
+                <div class="tst-name">Mohan Singh Negi</div>
+                <div class="tst-event">
+                  Wedding Reception, Baijro · 400 Guests
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tst-card reveal">
+            <div class="tst-q">"</div>
+            <div class="tst-stars">★★★★★</div>
+            <p class="tst-text">
+              Rawat Caterer  ne hamare engagement function ke liye jo khana
+              banaya tha, woh sabko bahut pasand aaya. sabne maza liya. Highly
+              recommended!
+            </p>
+            <div class="tst-author">
+              <div class="tst-av">👩</div>
+              <div>
+                <div class="tst-name">Rekha Bisht</div>
+                <div class="tst-event">
+                  Engagement Party, Uttarakhand · 200 Guests
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tst-card reveal">
+            <div class="tst-q">"</div>
+            <div class="tst-stars">★★★★★</div>
+            <p class="tst-text">
+              Ghar ki pooja ke liye Rawat Caterer ko book kiya. Satvik khana
+              bilkul shuddh tha, samay par aaye, sab kuch saaf-safai se banaya.
+              Bahut shukriya Dipesh ji!
+            </p>
+            <div class="tst-author">
+              <div class="tst-av">🙏</div>
+              <div>
+                <div class="tst-name">Geeta Rawat</div>
+                <div class="tst-event">
+                  Satyanarayan Pooja, Baijro · 70 Guests
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CONTACT ══ -->
+    <section class="contact" id="contact">
+      <div class="con-inner">
+        <div class="reveal">
+          <div class="sec-tag">Contact Us</div>
+          <h2 class="sec-h2">Book Your <span class="gold">Catering</span></h2>
+          <div class="divider"></div>
+          <p class="sec-sub" style="margin-bottom: 1.8rem">
+            Get in touch for a free consultation. We serve Baijro, Lansdowne,
+            Kotdwar, Pauri and all nearby villages.
+          </p>
+          <div class="con-cards">
+            <div class="con-card">
+              <div class="con-ic">📞</div>
+              <div>
+                <div class="con-lbl">Call Us</div>
+                <div class="con-val">
+                  <a href="tel:7351877259">7351877259</a>
+                </div>
+              </div>
+            </div>
+            <div class="con-card">
+              <div class="con-ic">💬</div>
+              <div>
+                <div class="con-lbl">WhatsApp</div>
+                <div class="con-val">
+                  <a href="https://wa.me/917351877259" target="_blank"
+                    >+91 73518 77259</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="con-card">
+              <div class="con-ic">📧</div>
+              <div>
+                <div class="con-lbl">Email Us</div>
+                <div class="con-val">
+                  <a
+                    href="/cdn-cgi/l/email-protection#2f5d4e584e5b4e5d564e41191e196f48424e4643014c4042"
+                    ><span
+                      class="__cf_email__"
+                      data-cfemail="bcceddcbddc8ddcec5ddd28a8d8afcdbd1ddd5d092dfd3d1"
+                      >rawataryan616@gmail.com</span
+                    ></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="con-card">
+              <div class="con-ic">👤</div>
+              <div>
+                <div class="con-lbl">Owner</div>
+                <div class="con-val">Dipesh Rawat</div>
+              </div>
+            </div>
+            <div class="con-card">
+              <div class="con-ic">📍</div>
+              <div>
+                <div class="con-lbl">Location</div>
+                <div class="con-val">
+                  Baijro Market(Pauri Garhwal ), Uttarakhand, India
+                </div>
+              </div>
+            </div>
+            <div class="con-card">
+              <div class="con-ic">⏰</div>
+              <div>
+                <div class="con-lbl">Available</div>
+                <div class="con-val">8:00 AM – 9:00 PM · All Days</div>
+              </div>
+            </div>
+          </div>
+          <div class="con-action-btns">
+            <a href="tel:7351877259" class="cta-call">📞 Call Now</a>
+            <a
+              href="https://wa.me/917351877259?text=Hello%20Rawat%20Caterer%2C%20I%20want%20to%20book%20catering%20for%20my%20event."
+              target="_blank"
+              class="cta-wab"
+              >💬 WhatsApp Now</a
+            >
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form class="con-form" id="enquiryForm" onsubmit="submitForm(event)">
+            <div class="f-row">
+              <div class="f-grp">
+                <label class="f-label">Your Name *</label>
+                <input
+                  type="text"
+                  id="f_name"
+                  class="f-input"
+                  placeholder="Full Name"
+                  required
+                />
+              </div>
+              <div class="f-grp">
+                <label class="f-label">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="f_phone"
+                  class="f-input"
+                  placeholder="Your Mobile No."
+                  required
+                />
+              </div>
+            </div>
+            <div class="f-grp">
+              <label class="f-label">Your Email *</label>
+              <input
+                type="email"
+                id="f_email"
+                class="f-input"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+            <div class="f-grp">
+              <label class="f-label">Event Type *</label>
+              <select id="f_event" class="f-select" required>
+                <option value="">Select Your Occasion</option>
+                <option>Wedding / Shaadi</option>
+                <option>Engagement / Sagai</option>
+                <option>Reception</option>
+                <option>Birthday Party</option>
+                <option>Pooja / Havan / Religious Function</option>
+                <option>Baby Shower / Mundan</option>
+                <option>Family Function / Get-Together</option>
+                <option>Corporate / Office Event</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="f-row">
+              <div class="f-grp">
+                <label class="f-label">Event Date</label>
+                <input type="date" id="f_date" class="f-input" />
+              </div>
+              <div class="f-grp">
+                <label class="f-label">No. of Guests</label>
+                <select id="f_guests" class="f-select">
+                  <option>Below 50</option>
+                  <option>50 – 100</option>
+                  <option>100 – 200</option>
+                  <option>200 – 500</option>
+                  <option>500 – 1000</option>
+                  <option>1000+</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-grp">
+              <label class="f-label">Event Location / Village</label>
+              <input
+                type="text"
+                id="f_location"
+                class="f-input"
+                placeholder="Where is your event? (village/town)"
+              />
+            </div>
+            <div class="f-grp">
+              <label class="f-label">Message / Special Requirements</label>
+              <textarea
+                id="f_message"
+                class="f-textarea"
+                placeholder="Veg/Non-veg preference, special dishes, any other requirements..."
+              ></textarea>
+            </div>
+            <button type="submit" class="f-submit" id="f_btn">
+              <span id="f_btn_text">📧 Send Enquiry →</span>
+              <span id="f_btn_loader" style="display: none">⏳ Sending...</span>
+            </button>
+            <div class="f-msg" id="fMsg" style="display: none"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <div class="foot-top">
+        <div>
+          <div class="foot-logo">Rawat <span>Caterer</span></div>
+          <p class="foot-about">
+            Fresh, hygienic and delicious catering for every occasion in Baijro
+            and Uttarakhand. Proudly serving the community since 2012.
+          </p>
+          <div class="foot-social">
+            <a class="s-btn" href="#" title="Facebook">f</a>
+            <a
+              class="s-btn"
+              href="https://wa.me/917351877259"
+              target="_blank"
+              title="WhatsApp"
+              >💬</a
+            >
+            <a class="s-btn" href="tel:7351877259" title="Call">📞</a>
+          </div>
+        </div>
+        <div>
+          <div class="foot-h">Our Services</div>
+          <ul class="foot-ul">
+            <li><a href="#services">Wedding Catering</a></li>
+            <li><a href="#services">Birthday Party</a></li>
+            <li><a href="#services">Engagement &amp; Reception</a></li>
+            <li><a href="#services">Pooja &amp; Havan</a></li>
+            <li><a href="#services">Veg &amp; Non-Veg</a></li>
+            <li><a href="#services">Sweets &amp; Snacks</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="foot-h">Quick Links</div>
+          <ul class="foot-ul">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="foot-h">Contact</div>
+          <ul class="foot-ul">
+            <li><a href="tel:7351877259">📞 7351877259</a></li>
+            <li>
+              <a href="https://wa.me/917351877259" target="_blank"
+                >💬 WhatsApp Us</a
+              >
+            </li>
+            <li>📍 Baijro Market</li>
+            <li>Uttarakhand, India</li>
+            <li>👤 Owner: Dipesh Rawat</li>
+            <li>⏰ 8 AM – 9 PM · All Days</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <div class="foot-copy">
+          © 2026 Rawat Caterer, Baijro, Uttarakhand. All rights reserved.
+        </div>
+        <div class="foot-dev">
+          Developed with ❤️ by <a href="#">Aryan Rawat</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══ FLOATING BUTTONS ══ -->
+    <div class="float-wrap">
+      <a
+        href="https://wa.me/917351877259?text=Hello%20Rawat%20Caterer%2C%20I%20want%20to%20enquire%20about%20catering."
+        target="_blank"
+        class="f-wa"
+      >
+        💬 <span>WhatsApp Us</span>
+      </a>
+      <a href="tel:7351877259" class="f-call" title="Call Now">📞</a>
+    </div>
+
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script>
+      // ── EMAILJS INIT ──
+      // HOW TO ACTIVATE REAL EMAIL SENDING – 3 easy steps:
+      // 1. Go to https://www.emailjs.com and create a FREE account
+      // 2. Add an Email Service (Gmail) → copy your Service ID below
+      // 3. Create an Email Template with these variables:
+      //    {{from_name}}, {{from_phone}}, {{from_email}},
+      //    {{event_type}}, {{event_date}}, {{guests}}, {{location}}, {{message}}
+      //    Then copy your Template ID and Public Key below
+      const EMAILJS_SERVICE_ID = "service_jeqekx1"; // e.g. 'service_abc123'
+      const EMAILJS_TEMPLATE_ID = "template_3hi29dx"; // e.g. 'template_xyz789'
+      const EMAILJS_PUBLIC_KEY = "QhPTJe8ZA9jZpy7Gc"; // e.g. 'aBcDeFgHiJkLmNoP'
+
+      emailjs.init(EMAILJS_PUBLIC_KEY);
+
+      // ── NAV SCROLL ──
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("navbar")
+          .classList.toggle("scrolled", window.scrollY > 55);
+      });
+
+      // ── HAMBURGER ──
+      const ham = document.getElementById("ham");
+      const mob = document.getElementById("mobMenu");
+      ham.addEventListener("click", () => {
+        ham.classList.toggle("open");
+        mob.classList.toggle("open");
+      });
+      function closeMob() {
+        ham.classList.remove("open");
+        mob.classList.remove("open");
+      }
+
+      // ── SCROLL REVEAL ──
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e, i) => {
+            if (e.isIntersecting) {
+              setTimeout(() => e.target.classList.add("visible"), i * 90);
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // ── FORM SUBMIT WITH EMAILJS ──
+      async function submitForm(e) {
+        e.preventDefault();
+
+        const name = document.getElementById("f_name").value.trim();
+        const phone = document.getElementById("f_phone").value.trim();
+        const email = document.getElementById("f_email").value.trim();
+        const event = document.getElementById("f_event").value;
+        const date = document.getElementById("f_date").value;
+        const guests = document.getElementById("f_guests").value;
+        const location = document.getElementById("f_location").value.trim();
+        const message = document.getElementById("f_message").value.trim();
+
+        const btnText = document.getElementById("f_btn_text");
+        const btnLoader = document.getElementById("f_btn_loader");
+        const btn = document.getElementById("f_btn");
+        const msgBox = document.getElementById("fMsg");
+
+        // Show loading state
+        btnText.style.display = "none";
+        btnLoader.style.display = "inline";
+        btn.disabled = true;
+        msgBox.style.display = "none";
+
+        const templateParams = {
+          to_email: "rawataryan616@gmail.com",
+          from_name: name,
+          from_phone: phone,
+          from_email: email || "Not provided",
+          event_type: event || "Not specified",
+          event_date: date || "Not specified",
+          guests: guests,
+          location: location || "Not specified",
+          message: message || "No special requirements",
+        };
+
+        // Check if EmailJS keys are configured
+        if (EMAILJS_SERVICE_ID === "YOUR_SERVICE_ID") {
+          // Demo mode — show success without actually sending
+          setTimeout(() => {
+            btnText.style.display = "inline";
+            btnLoader.style.display = "none";
+            btn.disabled = false;
+            msgBox.style.display = "block";
+            msgBox.style.color = "var(--green)";
+            msgBox.innerHTML =
+              "✅ Thank you <strong>" +
+              name +
+              "</strong>! Dipesh Rawat will contact you soon on <strong>" +
+              phone +
+              '</strong>.<br><small style="opacity:.7">(Note to developer: Configure EmailJS keys in the script to enable real email delivery to rawataryan616@gmail.com)</small>';
+            document.getElementById("enquiryForm").reset();
+          }, 1200);
+          return;
+        }
+
+        try {
+          await emailjs.send(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_TEMPLATE_ID,
+            templateParams,
+          );
+          msgBox.style.display = "block";
+          msgBox.style.color = "var(--green)";
+          msgBox.innerHTML =
+            "✅ Thank you <strong>" +
+            name +
+            "</strong>! Your enquiry has been sent to Rawat Caterer. Dipesh Rawat will contact you soon on <strong>" +
+            phone +
+            "</strong>.";
+          document.getElementById("enquiryForm").reset();
+        } catch (err) {
+          msgBox.style.display = "block";
+          msgBox.style.color = "#c0392b";
+          msgBox.innerHTML =
+            '❌ Could not send email. Please call directly: <a href="tel:7351877259" style="color:var(--gold);font-weight:700">7351877259</a> or WhatsApp us.';
+          console.error("EmailJS error:", err);
+        } finally {
+          btnText.style.display = "inline";
+          btnLoader.style.display = "none";
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </body>
+</html>
